@@ -1,0 +1,8 @@
+{
+  "name": "Susun Kata Arab - Game Edukasi SD",
+  "description": "Game interaktif menyusun kata bahasa Arab dengan tingkat kesulitan bertahap, sistem poin, dan animasi ceria untuk anak sekolah dasar.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
